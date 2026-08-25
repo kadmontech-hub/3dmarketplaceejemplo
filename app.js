@@ -61,7 +61,7 @@
     });
 
     viewer.addEventListener('error', () => {
-      loadingLabel.textContent = 'No se pudo cargar el modelo 3D';
+      loadingLabel.textContent = 'No se pudo cargar la Semilla';
       progressText.textContent = 'Revisá conexión y volvé a intentar';
       progressBar.style.width = '0%';
     });
@@ -81,7 +81,7 @@
 
   window.setTimeout(() => {
     if (!customElements.get('model-viewer') && !modelLoaded) {
-      loadingLabel.textContent = 'El visor 3D no pudo iniciar';
+      loadingLabel.textContent = 'La Semilla no pudo abrirse';
       progressText.textContent = 'Verificá que el navegador tenga conexión a Internet';
     }
   }, 9000);

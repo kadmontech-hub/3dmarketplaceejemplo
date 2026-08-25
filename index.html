@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#02090d" />
-  <title>SØD · Semilla 3D</title>
-  <meta name="description" content="Demo funcional de marketplace SØD con una Semilla GLB interactiva." />
+  <title>SØD · Semilla</title>
+  <meta name="description" content="Demo funcional de marketplace SØD con una Semilla interactiva." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23020a10'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='34' font-weight='700' fill='%2328d8ff'%3E%C3%98%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./styles.css" />
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.3.1/model-viewer.min.js"></script>
@@ -68,7 +68,7 @@
           <div>
             <div class="eyebrow">MERCADO</div>
             <h1>1 Semilla disponible</h1>
-            <p>Colección Elementos · Genesis · Demo 3D funcional</p>
+            <p>Colección Elementos · Genesis</p>
           </div>
           <div class="view-switch" aria-label="Vista del mercado">
             <button class="selected" type="button" aria-label="Vista cuadrícula">▦</button>
@@ -82,8 +82,7 @@
               <img src="./assets/cimiento-poster.webp" alt="Cimiento Silencioso" />
               <span class="rarity-mark">◇</span>
               <span class="element-mark">△</span>
-              <span class="three-d-badge">3D</span>
-              <div class="visual-fade"></div>
+                            <div class="visual-fade"></div>
             </div>
             <div class="card-body">
               <div class="card-code">ELEMENTOS · GENESIS · 01</div>
@@ -92,7 +91,7 @@
               <div class="card-divider"></div>
               <div class="resonance-row"><span>Resonancia</span><strong>259</strong></div>
               <button class="detail-button" id="openSeed" type="button">
-                <span>Ver Semilla en 3D</span><span aria-hidden="true">→</span>
+                <span>Ver detalle</span><span aria-hidden="true">→</span>
               </button>
             </div>
           </article>
@@ -115,7 +114,6 @@
             <div class="stage-atmosphere" aria-hidden="true"></div>
             <div class="ground-ring" aria-hidden="true"><span></span></div>
             <div class="viewer-topline">
-              <span class="viewer-badge"><span class="cube-icon">◇</span> 3D REAL</span>
               <button class="icon-button" id="fullscreenViewer" type="button" aria-label="Expandir visor">⛶</button>
             </div>
 
@@ -123,7 +121,7 @@
               id="seedModel"
               src="./assets/cimiento-silencioso-web.glb"
               poster="./assets/cimiento-poster.webp"
-              alt="Modelo 3D interactivo de la Semilla Cimiento Silencioso"
+              alt="Artefacto coleccionable de la Semilla Cimiento Silencioso"
               camera-controls
               auto-rotate
               auto-rotate-delay="2200"
@@ -140,43 +138,36 @@
 
             <div class="model-loading" id="modelLoading" aria-live="polite">
               <div class="loader-orbit"><span>Ø</span></div>
-              <strong id="loadingLabel">Preparando Semilla 3D…</strong>
+              <strong id="loadingLabel">Preparando Semilla…</strong>
               <div class="progress-track"><span id="progressBar"></span></div>
               <small id="progressText">0%</small>
             </div>
 
             <div class="viewer-help">
-              <span>↔ Arrastrá para rotar</span>
-              <span>·</span>
-              <span>Scroll para zoom</span>
+              <span>Arrastrá para explorar</span>
             </div>
             <span class="seed-number">01</span>
           </div>
-        </div>
 
-        <div class="seed-info">
-          <div class="eyebrow info-eyebrow">ELEMENTOS · GENESIS</div>
-          <h1 id="seedTitle">Cimiento Silencioso</h1>
-          <div class="info-tags"><span>◇ Común</span><span class="earth">△ Tierra</span></div>
-          <p class="seed-mantra">Sostener antes de expandir.</p>
-
-          <dl class="stats-grid">
+          <dl class="stats-grid viewer-stats">
             <div><dt>Resonancia</dt><dd>259</dd></div>
             <div><dt>Posición</dt><dd>1 / 33</dd></div>
             <div><dt>Colección</dt><dd>Elementos</dd></div>
             <div><dt>Estado</dt><dd>Por descubrir</dd></div>
           </dl>
+        </div>
+
+        <div class="seed-info">
+          <div class="eyebrow info-eyebrow">ELEMENTOS · GENESIS</div>
+          <h1 id="seedTitle">Cimiento Silencioso</h1>
+          <p class="seed-mantra">Sostener antes de expandir.</p>
+          <div class="info-tags"><span>◇ Común</span><span class="earth">△ Tierra</span></div>
 
           <div class="cta-row">
             <button class="primary-cta" type="button"><span>✦</span> Incorporar a Tesoros</button>
             <button class="secondary-cta" type="button"><span>▱</span> Abrir lectura profunda</button>
           </div>
           <p class="fineprint">Tesoros representa tu colección personal dentro de esta maqueta. No hay wallet, compra, mint ni transferencia conectada.</p>
-
-          <div class="tech-note">
-            <span class="tech-dot"></span>
-            <div><strong>Modelo GLB interactivo</strong><small>El objeto que ves es el asset 3D real cargado en el navegador.</small></div>
-          </div>
         </div>
       </div>
     </section>
