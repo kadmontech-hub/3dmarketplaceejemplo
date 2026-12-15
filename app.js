@@ -66,5 +66,8 @@
   $("#searchToggle").addEventListener("click",()=>{search.focus();$("#catalog").scrollIntoView({behavior:"smooth"});});
   $("#filterToggle").addEventListener("click",()=>pills.classList.toggle("expanded"));
   $("#profileBtn").addEventListener("click",()=>notify("Perfil de explorador · datos de demostración."));
+  const featuredSeed=$("#featuredSeed");
+  featuredSeed.addEventListener("click",()=>openDetail("tierra-01"));
+  featuredSeed.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openDetail("tierra-01");}});
   render();
 })();
